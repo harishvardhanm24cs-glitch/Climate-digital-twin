@@ -1,0 +1,8 @@
+[
+    {
+        "priority": "WARNING",
+        "dimension": "Temporal Coverage",
+        "issue": "Repository timestamp is unparseable.; Repository snapshot is older than 24 hours.",
+        "action": "Trigger a fresh repository build via the ClimateRepositoryManager."
+    }
+]

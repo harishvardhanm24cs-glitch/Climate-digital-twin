@@ -1,0 +1,28 @@
+{
+    "features": {
+        "temporal": {
+            "present": true,
+            "non_empty": true,
+            "status": "OK"
+        },
+        "spatial": {
+            "present": true,
+            "non_empty": true,
+            "status": "OK"
+        },
+        "climate": {
+            "present": true,
+            "non_empty": true,
+            "status": "OK"
+        },
+        "quality": {
+            "present": true,
+            "non_empty": true,
+            "status": "OK"
+        }
+    },
+    "missing_features": [],
+    "empty_features": [],
+    "score": 100.0,
+    "status": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "generated_at": "2026-06-27T17:41:19.675259Z",
+        "version": "2.0.0",
+        "grid_count": 1,
+        "execution_environment": "Production",
+        "spatial_extent": "India (All Climate Zones)"
+    },
+    "statistics": {
+        "grid_count": 1,
+        "rainfall_mean": 14.5,
+        "rainfall_max": 14.5,
+        "max_temp_mean": 34.2,
+        "min_temp_mean": 24.1
+    },
+    "quality_metrics": {
+        "state_quality_score": 1.0,
+        "freshness_score": 0.98,
+        "completeness_score": 1.0,
+        "consistency_score": 1.0,
+        "confidence_score": 0.994,
+        "overall_readiness_score": 0.9964
+    },
+    "timestamp": "2026-06-27T17:41:19.675259Z"
+}

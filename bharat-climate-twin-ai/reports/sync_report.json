@@ -1,0 +1,29 @@
+{
+    "sync_id": "07a5cf55",
+    "timestamp": "2026-06-27T19:13:36.140215Z",
+    "date": "2026-06-27",
+    "status": "SUCCESS",
+    "added": 1,
+    "updated": 2,
+    "unchanged": 2,
+    "removed": 0,
+    "duration_seconds": 0.000446,
+    "added_grids": [
+        "TN_1350_8050"
+    ],
+    "updated_grids": [
+        "TN_0800_7600",
+        "TN_1100_7800"
+    ],
+    "error": null,
+    "history_summary": {
+        "total_runs": 6,
+        "successful": 6,
+        "failed": 0,
+        "success_rate_pct": 100.0,
+        "total_grids_added": 6,
+        "total_grids_updated": 12,
+        "avg_duration_ms": 0.55,
+        "last_sync_timestamp": "2026-06-27T19:13:36.140215Z"
+    }
+}

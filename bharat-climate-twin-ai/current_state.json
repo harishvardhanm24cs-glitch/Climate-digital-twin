@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "engine_version": "1.1",
+        "compiled_at": "2026-06-27T18:49:53.090581Z",
+        "snapshot_date": "2026-06-27",
+        "total_grid_cells": 2
+    },
+    "grids": [
+        {
+            "grid_id": "TN_00425",
+            "timestamp": "2026-06-27T18:49:53.089811+00:00",
+            "rainfall": 21.4,
+            "max_temperature": 34.2,
+            "min_temperature": 25.0,
+            "risk_score": 1.2,
+            "status": "CURRENT",
+            "last_updated": "2026-06-27T18:49:53.089968Z",
+            "version": 1
+        },
+        {
+            "grid_id": "IN_GRID_1300_8025",
+            "timestamp": "2026-06-27T18:49:53.089811+00:00",
+            "rainfall": 14.5,
+            "max_temperature": 33.1,
+            "min_temperature": 24.0,
+            "risk_score": 0.8,
+            "status": "CURRENT",
+            "last_updated": "2026-06-27T18:49:53.089972Z",
+            "version": 1
+        }
+    ]
+}

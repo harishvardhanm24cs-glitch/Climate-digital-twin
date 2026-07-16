@@ -1,0 +1,11 @@
+{
+    "snapshot_age_seconds": null,
+    "freshness_ok": false,
+    "lineage_present": true,
+    "issues": [
+        "Repository timestamp is unparseable.",
+        "Repository snapshot is older than 24 hours."
+    ],
+    "score": 80.0,
+    "status": "PASS"
+}

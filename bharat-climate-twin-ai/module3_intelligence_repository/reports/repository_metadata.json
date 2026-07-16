@@ -1,0 +1,15 @@
+{
+    "version": "1.0.0",
+    "timestamp": "2026-06-27T21:47:29.358290+00:00Z",
+    "region": "Tamil Nadu, India",
+    "lineage": {
+        "module2_twin_version": "2.6.0",
+        "analysis_version": "3.1.0",
+        "feature_version": "3.2.0",
+        "indices_version": "3.3.0",
+        "anomaly_version": "3.4.0"
+    },
+    "quality": "VALIDATED",
+    "confidence": "HIGH",
+    "source": "Bharat Climate Twin Platform"
+}

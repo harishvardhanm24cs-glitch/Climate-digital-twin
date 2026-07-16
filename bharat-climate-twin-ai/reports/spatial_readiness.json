@@ -1,0 +1,41 @@
+{
+    "covered_districts": [
+        "Chennai",
+        "Coimbatore",
+        "Madurai",
+        "Trichy",
+        "Salem",
+        "Vellore",
+        "Thanjavur",
+        "Kanyakumari",
+        "Dindigul",
+        "Erode",
+        "Tirunelveli",
+        "Tiruppur",
+        "Thoothukudi",
+        "Namakkal",
+        "Karur"
+    ],
+    "missing_districts": [],
+    "district_status": {
+        "Chennai": "COVERED",
+        "Coimbatore": "COVERED",
+        "Madurai": "COVERED",
+        "Trichy": "COVERED",
+        "Salem": "COVERED",
+        "Vellore": "COVERED",
+        "Thanjavur": "COVERED",
+        "Kanyakumari": "COVERED",
+        "Dindigul": "COVERED",
+        "Erode": "COVERED",
+        "Tirunelveli": "COVERED",
+        "Tiruppur": "COVERED",
+        "Thoothukudi": "COVERED",
+        "Namakkal": "COVERED",
+        "Karur": "COVERED"
+    },
+    "total_expected": 15,
+    "total_covered": 15,
+    "score": 100.0,
+    "status": "PASS"
+}

@@ -1,0 +1,16 @@
+{
+    "TestModel": {
+        "model_name": "TestModel",
+        "model_type": "random_forest",
+        "version": "1.0.0",
+        "file_path": "ai-engine/weights_test\\testmodel_1.0.0.joblib",
+        "saved_at": "2026-06-27T16:52:20.633740Z",
+        "metrics": {
+            "rmse": 1.2
+        },
+        "hyperparameters": {
+            "depth": 5
+        },
+        "is_active": true
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "timestamp": "2026-06-25T19:00:58.010690+00:00",
+    "status": "HEALTHY",
+    "database": {
+        "connection_ok": true,
+        "postgis_enabled": true,
+        "tables_exist_ok": true,
+        "spatial_index_ok": true,
+        "total_records": 1986,
+        "query_latency_ms": 58.94,
+        "geometry_audit_ok": true,
+        "details": ""
+    },
+    "pipeline": {
+        "last_run_status": "SUCCESS",
+        "records_processed": 1986,
+        "records_inserted": 1986,
+        "last_execution_time": "2026-06-26T00:30:42.859021",
+        "errors": null
+    },
+    "synchronization": {
+        "total_runs": 0,
+        "success_rate_percent": 0.0,
+        "last_sync_timestamp": null,
+        "last_sync_status": "UNKNOWN",
+        "total_grids_added": 0,
+        "total_grids_updated": 0,
+        "total_grids_removed": 0
+    },
+    "state_engine": {
+        "active_grids_count": 0,
+        "cache_memory_bytes": 0,
+        "validation_status": "OK",
+        "status_distribution": {},
+        "version_distribution": {}
+    },
+    "api": {
+        "endpoints_registered": 7,
+        "status_ok": true,
+        "metrics_enabled": true
+    },
+    "memory": {
+        "host_total_gb": 7.84,
+        "host_used_gb": 6.67,
+        "host_percent_used": 85.0,
+        "process_rss_mb": 120.0
+    },
+    "performance": {
+        "state_refresh_avg_ms": 0.0,
+        "tile_rendering_avg_ms": 0.0,
+        "scenario_simulation_avg_ms": 0.0,
+        "event_detection_avg_ms": 0.0
+    }
+}

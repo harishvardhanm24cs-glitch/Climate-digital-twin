@@ -1,0 +1,27 @@
+{
+    "profiles": {
+        "analysis": {
+            "present": true,
+            "status": "OK"
+        },
+        "features": {
+            "present": true,
+            "status": "OK"
+        },
+        "indices": {
+            "present": true,
+            "status": "OK"
+        },
+        "anomalies": {
+            "present": true,
+            "status": "OK"
+        },
+        "metadata": {
+            "present": true,
+            "status": "OK"
+        }
+    },
+    "missing_profiles": [],
+    "score": 100.0,
+    "status": "PASS"
+}

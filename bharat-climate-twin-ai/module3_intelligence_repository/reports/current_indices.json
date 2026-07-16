@@ -1,0 +1,22 @@
+{
+    "climate": {
+        "source": "indices_repository",
+        "status": "unavailable"
+    },
+    "rainfall": {
+        "source": "indices_repository",
+        "status": "unavailable"
+    },
+    "temperature": {
+        "source": "indices_repository",
+        "status": "unavailable"
+    },
+    "district": {
+        "source": "indices_repository",
+        "status": "unavailable"
+    },
+    "statistics": {
+        "source": "indices_repository",
+        "status": "unavailable"
+    }
+}

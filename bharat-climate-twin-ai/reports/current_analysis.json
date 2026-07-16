@@ -1,0 +1,18 @@
+{
+    "regional": {
+        "source": "analysis_repository",
+        "status": "unavailable"
+    },
+    "seasonal": {
+        "source": "analysis_repository",
+        "status": "unavailable"
+    },
+    "trend": {
+        "source": "analysis_repository",
+        "status": "unavailable"
+    },
+    "statistics": {
+        "source": "analysis_repository",
+        "status": "unavailable"
+    }
+}

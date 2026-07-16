@@ -1,0 +1,199 @@
+{
+    "timestamp": "2026-06-27T23:51:00.814521+00:00Z",
+    "ai_readiness_score": 96.0,
+    "dimension_scores": {
+        "repository_completeness": 100.0,
+        "feature_completeness": 100.0,
+        "quality_score": 100.0,
+        "temporal_coverage": 80.0,
+        "spatial_coverage": 100.0,
+        "metadata_integrity": 100.0
+    },
+    "gate": {
+        "gate_passed": true,
+        "status": "PASS",
+        "violations": [],
+        "checks": {
+            "repository_completeness": {
+                "actual": 100.0,
+                "minimum": 80.0,
+                "passed": true
+            },
+            "feature_completeness": {
+                "actual": 100.0,
+                "minimum": 80.0,
+                "passed": true
+            },
+            "quality_score": {
+                "actual": 100.0,
+                "minimum": 80.0,
+                "passed": true
+            },
+            "temporal_coverage": {
+                "actual": 80.0,
+                "minimum": 70.0,
+                "passed": true
+            },
+            "spatial_coverage": {
+                "actual": 100.0,
+                "minimum": 60.0,
+                "passed": true
+            },
+            "metadata_integrity": {
+                "actual": 100.0,
+                "minimum": 80.0,
+                "passed": true
+            }
+        }
+    },
+    "repository_quality": {
+        "profiles": {
+            "analysis": {
+                "present": true,
+                "status": "OK"
+            },
+            "features": {
+                "present": true,
+                "status": "OK"
+            },
+            "indices": {
+                "present": true,
+                "status": "OK"
+            },
+            "anomalies": {
+                "present": true,
+                "status": "OK"
+            },
+            "metadata": {
+                "present": true,
+                "status": "OK"
+            }
+        },
+        "missing_profiles": [],
+        "score": 100.0,
+        "status": "PASS"
+    },
+    "feature_quality": {
+        "features": {
+            "temporal": {
+                "present": true,
+                "non_empty": true,
+                "status": "OK"
+            },
+            "spatial": {
+                "present": true,
+                "non_empty": true,
+                "status": "OK"
+            },
+            "climate": {
+                "present": true,
+                "non_empty": true,
+                "status": "OK"
+            },
+            "quality": {
+                "present": true,
+                "non_empty": true,
+                "status": "OK"
+            }
+        },
+        "missing_features": [],
+        "empty_features": [],
+        "score": 100.0,
+        "status": "PASS"
+    },
+    "spatial_readiness": {
+        "covered_districts": [
+            "Chennai",
+            "Coimbatore",
+            "Madurai",
+            "Trichy",
+            "Salem",
+            "Vellore",
+            "Thanjavur",
+            "Kanyakumari",
+            "Dindigul",
+            "Erode",
+            "Tirunelveli",
+            "Tiruppur",
+            "Thoothukudi",
+            "Namakkal",
+            "Karur"
+        ],
+        "missing_districts": [],
+        "district_status": {
+            "Chennai": "COVERED",
+            "Coimbatore": "COVERED",
+            "Madurai": "COVERED",
+            "Trichy": "COVERED",
+            "Salem": "COVERED",
+            "Vellore": "COVERED",
+            "Thanjavur": "COVERED",
+            "Kanyakumari": "COVERED",
+            "Dindigul": "COVERED",
+            "Erode": "COVERED",
+            "Tirunelveli": "COVERED",
+            "Tiruppur": "COVERED",
+            "Thoothukudi": "COVERED",
+            "Namakkal": "COVERED",
+            "Karur": "COVERED"
+        },
+        "total_expected": 15,
+        "total_covered": 15,
+        "score": 100.0,
+        "status": "PASS"
+    },
+    "temporal_readiness": {
+        "snapshot_age_seconds": null,
+        "freshness_ok": false,
+        "lineage_present": true,
+        "issues": [
+            "Repository timestamp is unparseable.",
+            "Repository snapshot is older than 24 hours."
+        ],
+        "score": 80.0,
+        "status": "PASS"
+    },
+    "metadata_integrity": {
+        "details": {
+            "version": {
+                "present": true,
+                "value": "1.0.0"
+            },
+            "timestamp": {
+                "present": true,
+                "value": "2026-06-27T23:51:00.776950+00:00Z"
+            },
+            "region": {
+                "present": true,
+                "value": "Tamil Nadu, India"
+            },
+            "lineage": {
+                "present": true,
+                "value": "{'analysis_version': '3.1.0'}"
+            },
+            "quality": {
+                "present": true,
+                "value": "VALIDATED"
+            },
+            "confidence": {
+                "present": true,
+                "value": "HIGH"
+            },
+            "source": {
+                "present": true,
+                "value": "Bharat Climate Twin Platform"
+            }
+        },
+        "missing_keys": [],
+        "score": 100.0,
+        "status": "PASS"
+    },
+    "recommendations": [
+        {
+            "priority": "WARNING",
+            "dimension": "Temporal Coverage",
+            "issue": "Repository timestamp is unparseable.; Repository snapshot is older than 24 hours.",
+            "action": "Trigger a fresh repository build via the ClimateRepositoryManager."
+        }
+    ]
+}

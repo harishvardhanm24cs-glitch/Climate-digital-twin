@@ -1,0 +1,21 @@
+{
+    "Production_LSTM_v1": {
+        "model_name": "Production_LSTM_v1",
+        "model_type": "lstm",
+        "version": "1.0.0",
+        "file_path": "ai-engine/weights\\production_lstm_v1_1.0.0.pt",
+        "saved_at": "2026-06-27T16:52:23.432991Z",
+        "metrics": {
+            "rmse": 9.4752,
+            "mae": 1.3216,
+            "r2": 0.0109,
+            "mape": 30969.6228
+        },
+        "hyperparameters": {
+            "epochs": 15,
+            "lr": 0.005,
+            "hidden_dim": 32
+        },
+        "is_active": true
+    }
+}

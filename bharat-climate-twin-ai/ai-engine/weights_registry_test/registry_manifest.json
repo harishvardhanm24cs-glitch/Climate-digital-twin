@@ -1,0 +1,130 @@
+{
+    "models": {
+        "Climate_LSTM": {
+            "versions": {
+                "v1.0.0": {
+                    "version": "v1.0.0",
+                    "model_name": "Climate_LSTM",
+                    "model_type": "lstm",
+                    "file_path": "ai-engine/weights_registry_test\\model_v1.pt",
+                    "registered_at": "2026-06-27T16:54:16.529589Z",
+                    "metrics": {
+                        "rmse": 1.5,
+                        "r2": 0.9,
+                        "mae": 1.2,
+                        "mape": 5.0
+                    },
+                    "hyperparameters": {
+                        "lr": 0.001,
+                        "epochs": 10
+                    },
+                    "training_time_seconds": 12.45,
+                    "dataset_info": {
+                        "dataset_path": "climate_features.csv",
+                        "dataset_hash": "a1b2c3d4",
+                        "num_samples": 3637
+                    },
+                    "history": [
+                        "Registered at 2026-06-27T16:54:16.529589Z",
+                        "Promoted to ACTIVE (Previous: None)",
+                        "ROLLED BACK to ACTIVE at 2026-06-27T16:54:16.531536Z (Demoted: v1.1.0)"
+                    ]
+                },
+                "v1.1.0": {
+                    "version": "v1.1.0",
+                    "model_name": "Climate_LSTM",
+                    "model_type": "lstm",
+                    "file_path": "ai-engine/weights_registry_test\\model_v1_1.pt",
+                    "registered_at": "2026-06-27T16:54:16.530146Z",
+                    "metrics": {
+                        "rmse": 1.1,
+                        "r2": 0.94,
+                        "mae": 0.9,
+                        "mape": 3.8
+                    },
+                    "hyperparameters": {
+                        "lr": 0.0005,
+                        "epochs": 15
+                    },
+                    "training_time_seconds": 18.2,
+                    "dataset_info": {
+                        "dataset_path": "climate_features.csv",
+                        "dataset_hash": "a1b2c3d4",
+                        "num_samples": 3637
+                    },
+                    "history": [
+                        "Registered at 2026-06-27T16:54:16.530146Z",
+                        "Promoted to ACTIVE (Previous: v1.0.0)"
+                    ]
+                },
+                "v0.9.0": {
+                    "version": "v0.9.0",
+                    "model_name": "Climate_LSTM",
+                    "model_type": "lstm",
+                    "file_path": "ai-engine/weights_registry_test\\model_v0_9.pt",
+                    "registered_at": "2026-06-27T16:54:16.530849Z",
+                    "metrics": {
+                        "rmse": 2.8,
+                        "r2": 0.75,
+                        "mae": 2.1,
+                        "mape": 12.0
+                    },
+                    "hyperparameters": {
+                        "lr": 0.01,
+                        "epochs": 5
+                    },
+                    "training_time_seconds": 6.1,
+                    "dataset_info": {
+                        "dataset_path": "climate_features.csv",
+                        "dataset_hash": "unknown_hash",
+                        "num_samples": 0
+                    },
+                    "history": [
+                        "Registered at 2026-06-27T16:54:16.530849Z"
+                    ]
+                }
+            }
+        },
+        "Registry_Integrated_LSTM": {
+            "versions": {
+                "v2.0.0": {
+                    "version": "v2.0.0",
+                    "model_name": "Registry_Integrated_LSTM",
+                    "model_type": "lstm",
+                    "file_path": "ai-engine/weights_registry_test\\registry_integrated_lstm_v2_0_0.pt",
+                    "registered_at": "2026-06-27T16:54:18.800671Z",
+                    "metrics": {
+                        "rmse": 9.4667,
+                        "mae": 1.2709,
+                        "r2": 0.0127,
+                        "mape": 25889.641
+                    },
+                    "hyperparameters": {
+                        "epochs": 15,
+                        "lr": 0.005,
+                        "hidden_dim": 32
+                    },
+                    "training_time_seconds": 2.262,
+                    "dataset_info": {
+                        "dataset_path": "D:\\Climate digital twin\\bharat-climate-twin-ai\\climate_features.csv",
+                        "dataset_hash": "c2b96c69cfd40c62",
+                        "num_samples": 3635,
+                        "target_variables": [
+                            "monthly_rainfall",
+                            "monthly_temperature",
+                            "temperature_range"
+                        ]
+                    },
+                    "history": [
+                        "Registered at 2026-06-27T16:54:18.800671Z",
+                        "Promoted to ACTIVE (Previous: None)"
+                    ]
+                }
+            }
+        }
+    },
+    "active_pointers": {
+        "Climate_LSTM": "v1.0.0",
+        "Registry_Integrated_LSTM": "v2.0.0"
+    }
+}

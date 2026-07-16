@@ -1,0 +1,26 @@
+{
+    "canonical_fields": [
+        "observation_id",
+        "observation_date",
+        "latitude",
+        "longitude",
+        "rainfall_mm",
+        "max_temperature_c",
+        "min_temperature_c",
+        "source",
+        "quality_score",
+        "dataset_version"
+    ],
+    "field_types": {
+        "observation_id": "str",
+        "observation_date": "str",
+        "latitude": "float64",
+        "longitude": "float64",
+        "rainfall_mm": "float64",
+        "max_temperature_c": "float64",
+        "min_temperature_c": "float64",
+        "source": "str",
+        "quality_score": "float64",
+        "dataset_version": "str"
+    }
+}

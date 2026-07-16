@@ -1,0 +1,143 @@
+{
+    "timestamp": "2026-06-25T18:07:43.646169Z",
+    "overall_status": "PASS",
+    "datasets": {
+        "climate_master.csv": {
+            "file_name": "climate_master.csv",
+            "file_path": "D:/Climate digital twin/bharat-climate-twin-ai/data/processed/climate_master.csv",
+            "status": "PASS",
+            "record_count": 25794080,
+            "health_score": 100.0,
+            "checks": {
+                "missing_values": {
+                    "status": "PASS",
+                    "counts": {
+                        "date": 0,
+                        "latitude": 0,
+                        "longitude": 0,
+                        "rainfall": 18541755,
+                        "max_temperature": 25146283,
+                        "min_temperature": 25146200
+                    },
+                    "percentages": {
+                        "date": 0.0,
+                        "latitude": 0.0,
+                        "longitude": 0.0,
+                        "rainfall": 71.8838,
+                        "max_temperature": 97.4886,
+                        "min_temperature": 97.4883
+                    },
+                    "details": "Critical missing in date/lat/lon: False"
+                },
+                "duplicates": {
+                    "status": "PASS",
+                    "count": 0,
+                    "details": "Found 0 duplicate coordinate-date records."
+                },
+                "coordinates": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "details": "Coordinates outside India bounding box: 0 records."
+                },
+                "rainfall": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "extreme_warnings_count": 0,
+                    "details": "Negative rainfall: 0 rows. Extreme values (>2000mm): 0 rows."
+                },
+                "temperatures": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "out_of_physical_bounds": 0,
+                    "max_less_than_min": 0,
+                    "details": "Out of physical range: 0 rows. Max temp < Min temp: 0 rows."
+                },
+                "dates": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "details": "Invalid date formats or values: 0 rows."
+                }
+            }
+        },
+        "tamil_nadu_climate_grid.csv": {
+            "file_name": "tamil_nadu_climate_grid.csv",
+            "file_path": "D:/Climate digital twin/bharat-climate-twin-ai/data/processed/tamil_nadu_climate_grid.csv",
+            "status": "PASS",
+            "record_count": 580011,
+            "health_score": 100.0,
+            "checks": {
+                "missing_values": {
+                    "status": "PASS",
+                    "counts": {
+                        "grid_id": 0,
+                        "date": 0,
+                        "latitude": 0,
+                        "longitude": 0,
+                        "rainfall": 160704,
+                        "max_temperature": 538013,
+                        "min_temperature": 538013,
+                        "temperature_range": 538013,
+                        "geom_wkt": 0
+                    },
+                    "percentages": {
+                        "grid_id": 0.0,
+                        "date": 0.0,
+                        "latitude": 0.0,
+                        "longitude": 0.0,
+                        "rainfall": 27.7071,
+                        "max_temperature": 92.7591,
+                        "min_temperature": 92.7591,
+                        "temperature_range": 92.7591,
+                        "geom_wkt": 0.0
+                    },
+                    "details": "Critical missing fields: False"
+                },
+                "duplicates": {
+                    "status": "PASS",
+                    "count": 0,
+                    "dup_grid_date_count": 0,
+                    "dup_coord_date_count": 0,
+                    "details": "Duplicate coordinates-date: 0. Duplicate grid_id-date: 0."
+                },
+                "coordinates": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "details": "Coordinates outside Tamil Nadu bounding box: 0 records."
+                },
+                "rainfall": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "extreme_warnings_count": 0,
+                    "details": "Negative rainfall: 0 rows. Extreme values (>2000mm): 0 rows."
+                },
+                "temperatures": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "out_of_physical_bounds": 0,
+                    "max_less_than_min": 0,
+                    "calculation_errors": 0,
+                    "details": "OOB: 0, Max < Min: 0, Range error: 0."
+                },
+                "grid_id_integrity": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "format_failures": 0,
+                    "inconsistent_mapping_grids": [],
+                    "details": "Format errors: 0. Inconsistent spatial mapping IDs: 0."
+                },
+                "dates": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "details": "Invalid date formats or values: 0 rows."
+                },
+                "wkt_consistency": {
+                    "status": "PASS",
+                    "invalid_count": 0,
+                    "format_failures": 0,
+                    "alignment_failures": 0,
+                    "details": "WKT Format errors: 0. Coordinate alignments: 0."
+                }
+            }
+        }
+    }
+}

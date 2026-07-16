@@ -1,0 +1,254 @@
+{
+  "RF25_ind2022_rfp25.nc": {
+    "filename": "RF25_ind2022_rfp25.nc",
+    "dataset_type": "Rainfall",
+    "number_of_rows": 129,
+    "number_of_columns": 135,
+    "spatial_resolution": "0.25 deg x 0.25 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84 Geographic)",
+    "variables": [
+      "RAINFALL"
+    ],
+    "dimensions": {
+      "TIME": 365,
+      "LATITUDE": 129,
+      "LONGITUDE": 135
+    },
+    "missing_values": 4544615
+  },
+  "RF25_ind2023_rfp25.nc": {
+    "filename": "RF25_ind2023_rfp25.nc",
+    "dataset_type": "Rainfall",
+    "number_of_rows": 129,
+    "number_of_columns": 135,
+    "spatial_resolution": "0.25 deg x 0.25 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84 Geographic)",
+    "variables": [
+      "RAINFALL"
+    ],
+    "dimensions": {
+      "TIME": 365,
+      "LATITUDE": 129,
+      "LONGITUDE": 135
+    },
+    "missing_values": 4544694
+  },
+  "RF25_ind2024_rfp25.nc": {
+    "filename": "RF25_ind2024_rfp25.nc",
+    "dataset_type": "Rainfall",
+    "number_of_rows": 129,
+    "number_of_columns": 135,
+    "spatial_resolution": "0.25 deg x 0.25 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84 Geographic)",
+    "variables": [
+      "RAINFALL"
+    ],
+    "dimensions": {
+      "TIME": 366,
+      "LATITUDE": 129,
+      "LONGITUDE": 135
+    },
+    "missing_values": 4557066
+  },
+  "RF25_ind2025_rfp25.nc": {
+    "filename": "RF25_ind2025_rfp25.nc",
+    "dataset_type": "Rainfall",
+    "number_of_rows": 129,
+    "number_of_columns": 135,
+    "spatial_resolution": "0.25 deg x 0.25 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84 Geographic)",
+    "variables": [
+      "RAINFALL"
+    ],
+    "dimensions": {
+      "TIME": 365,
+      "LATITUDE": 129,
+      "LONGITUDE": 135
+    },
+    "missing_values": 4544615
+  },
+  "Maxtemp_MaxT_2021.GRD": {
+    "filename": "Maxtemp_MaxT_2021.GRD",
+    "dataset_type": "Max Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "max_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221347
+  },
+  "Maxtemp_MaxT_2022.GRD": {
+    "filename": "Maxtemp_MaxT_2022.GRD",
+    "dataset_type": "Max Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "max_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221248
+  },
+  "Maxtemp_MaxT_2023.GRD": {
+    "filename": "Maxtemp_MaxT_2023.GRD",
+    "dataset_type": "Max Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "max_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221249
+  },
+  "Maxtemp_MaxT_2024.GRD": {
+    "filename": "Maxtemp_MaxT_2024.GRD",
+    "dataset_type": "Max Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "max_temperature"
+    ],
+    "dimensions": {
+      "days": 366,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221932
+  },
+  "Maxtemp_MaxT_2025.GRD": {
+    "filename": "Maxtemp_MaxT_2025.GRD",
+    "dataset_type": "Max Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "max_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221213
+  },
+  "Mintemp_MinT_2021.GRD": {
+    "filename": "Mintemp_MinT_2021.GRD",
+    "dataset_type": "Min Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "min_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221369
+  },
+  "Mintemp_MinT_2022.GRD": {
+    "filename": "Mintemp_MinT_2022.GRD",
+    "dataset_type": "Min Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "min_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221249
+  },
+  "Mintemp_MinT_2023.GRD": {
+    "filename": "Mintemp_MinT_2023.GRD",
+    "dataset_type": "Min Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "min_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221219
+  },
+  "Mintemp_MinT_2024.GRD": {
+    "filename": "Mintemp_MinT_2024.GRD",
+    "dataset_type": "Min Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "min_temperature"
+    ],
+    "dimensions": {
+      "days": 366,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221848
+  },
+  "Mintemp_MinT_2025.GRD": {
+    "filename": "Mintemp_MinT_2025.GRD",
+    "dataset_type": "Min Temperature",
+    "number_of_rows": 31,
+    "number_of_columns": 31,
+    "spatial_resolution": "1.00 deg x 1.00 deg",
+    "temporal_resolution": "Daily",
+    "coordinate_system": "EPSG:4326 (WGS 84)",
+    "variables": [
+      "min_temperature"
+    ],
+    "dimensions": {
+      "days": 365,
+      "rows": 31,
+      "cols": 31
+    },
+    "missing_values": 221221
+  }
+}

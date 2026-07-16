@@ -1,0 +1,74 @@
+# Bharat Climate Twin AI Configuration File
+
+# 1. Dataset and Directory Paths
+paths:
+  # Output folders
+  processed_dir: "data/processed"
+  master_output: "data/processed/climate_master.csv"
+  external_dir: "data/external"
+  imd_dir: "data/imd"
+  insat_dir: "data/insat"
+  
+  # Organized raw datasets directories
+  rainfall_dir: "data/raw/rainfall"
+  max_temp_dir: "data/raw/max_temperature"
+  min_temp_dir: "data/raw/min_temperature"
+  
+  # Supported formats for IMD gridded datasets
+  supported_formats:
+    - ".nc"
+    - ".nc4"
+    - ".netcdf"
+    - ".grd"
+
+  # Future INSAT dataset placeholders
+  insat_raw_dir: "data/raw/insat"
+  insat_supported_formats:
+    - ".h5"
+    - ".hdf5"
+  
+  # Legacy paths for backwards compatibility
+  raw_rainfall: "data/raw/imd_rainfall.csv"
+  raw_max_temp: "data/raw/imd_max_temp.csv"
+  raw_min_temp: "data/raw/imd_min_temp.csv"
+  
+  # Logs directory
+  logs_dir: "logs"
+  log_file: "logs/pipeline.log"
+
+# 2. Database Connection Placeholders (use environment variables in production)
+database:
+  host: "localhost"
+  port: 5432
+  dbname: "bharat_climate_db"
+  user: "postgres"
+  password: "password_placeholder"
+
+# 3. Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  pipeline_log: "logs/pipeline.log"
+  analysis_log: "logs/analysis.log"
+
+# 4. Pipeline Validation & Geospatial Bounds Configuration
+validation:
+  # Standard meteorological range thresholds
+  temperature:
+    min: -20.0
+    max: 55.0
+  rainfall:
+    min: 0.0
+    max: 1000.0  # Max daily rain in mm
+
+features:
+  # Window sizes in days for moving averages
+  rolling_windows: [7, 30]
+
+pipeline:
+  grid_bounds:
+    lat_min: 6.0
+    lat_max: 38.0
+    lon_min: 68.0
+    lon_max: 98.0
+  resample_resolution: 0.25

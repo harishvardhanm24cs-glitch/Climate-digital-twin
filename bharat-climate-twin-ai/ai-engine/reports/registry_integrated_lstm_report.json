@@ -1,0 +1,80 @@
+{
+    "model_name": "Registry_Integrated_LSTM",
+    "timestamp": "2026-06-27T16:54:18.801330Z",
+    "metrics": {
+        "overall": {
+            "rmse": 9.4667,
+            "mae": 1.2709,
+            "r2": 0.0127,
+            "mape": 25889.641
+        },
+        "per_variable": {
+            "monthly_rainfall": {
+                "rmse": 15.924,
+                "mae": 3.0361,
+                "r2": 0.0001,
+                "mape": 57209.0286
+            },
+            "monthly_temperature": {
+                "rmse": 3.7924,
+                "mae": 0.6451,
+                "r2": 0.0063,
+                "mape": 18721.373
+            },
+            "temperature_range": {
+                "rmse": 0.948,
+                "mae": 0.1316,
+                "r2": 0.0083,
+                "mape": 1738.5215
+            }
+        }
+    },
+    "cross_validation": {
+        "num_folds": 3,
+        "fold_details": [
+            {
+                "fold": 1,
+                "metrics": {
+                    "rmse": 9.8002,
+                    "mae": 1.7213,
+                    "r2": 0.0074,
+                    "mape": 29571.1763
+                }
+            },
+            {
+                "fold": 2,
+                "metrics": {
+                    "rmse": 7.7163,
+                    "mae": 0.8426,
+                    "r2": 0.007,
+                    "mape": 17542.068
+                }
+            },
+            {
+                "fold": 3,
+                "metrics": {
+                    "rmse": 0.5031,
+                    "mae": 0.4026,
+                    "r2": 0.0,
+                    "mape": 40264.5076
+                }
+            }
+        ],
+        "mean_rmse": 6.0065,
+        "std_rmse": 3.9834,
+        "mean_r2": 0.0048,
+        "std_r2": 0.0034
+    },
+    "best_hyperparameters": {
+        "epochs": 15,
+        "lr": 0.005,
+        "hidden_dim": 32
+    },
+    "retrain_status": {
+        "status": "SUCCESS",
+        "promoted": true,
+        "test_rmse": 9.4667,
+        "test_r2": 0.0127,
+        "training_time_seconds": 2.262
+    }
+}

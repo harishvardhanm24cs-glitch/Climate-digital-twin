@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-06-25T23:34:26.204137Z",
+  "total_records": 25794080,
+  "columns": [
+    "date",
+    "latitude",
+    "longitude",
+    "rainfall",
+    "max_temperature",
+    "min_temperature"
+  ],
+  "co_occurrence": {
+    "all_three_present": 451054,
+    "only_rainfall_present": 6800903,
+    "only_temperatures_present": 196444
+  },
+  "missingness": {
+    "rainfall_missing_count": 18541755,
+    "rainfall_missing_percentage": 71.88,
+    "max_temperature_missing_count": 25146283,
+    "max_temperature_missing_percentage": 97.49,
+    "min_temperature_missing_count": 25146200,
+    "min_temperature_missing_percentage": 97.49
+  },
+  "validation": {
+    "duplicate_records_on_keys": 0,
+    "latitude_violations_count": 0,
+    "longitude_violations_count": 0,
+    "status": "PASS"
+  },
+  "value_statistics": {
+    "rainfall": {
+      "min": 0.0,
+      "max": 979.14,
+      "mean": 3.3002685869703856
+    },
+    "max_temperature": {
+      "min": 2.73,
+      "max": 48.09,
+      "mean": 30.8037483501776
+    },
+    "min_temperature": {
+      "min": -7.07,
+      "max": 32.95,
+      "mean": 19.281744011236647
+    }
+  }
+}

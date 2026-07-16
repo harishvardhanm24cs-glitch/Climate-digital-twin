@@ -1,0 +1,38 @@
+[
+    {
+        "grid_id": "GRID_01",
+        "base_date": "2026-06-25",
+        "horizon_days": 1,
+        "target_date": "2026-06-26",
+        "predicted_rainfall": 8.68,
+        "predicted_max_temperature": 31.05,
+        "predicted_min_temperature": 21.34
+    },
+    {
+        "grid_id": "GRID_01",
+        "base_date": "2026-06-25",
+        "horizon_days": 3,
+        "target_date": "2026-06-28",
+        "predicted_rainfall": 7.35,
+        "predicted_max_temperature": 31.68,
+        "predicted_min_temperature": 21.85
+    },
+    {
+        "grid_id": "GRID_01",
+        "base_date": "2026-06-25",
+        "horizon_days": 7,
+        "target_date": "2026-07-02",
+        "predicted_rainfall": 9.57,
+        "predicted_max_temperature": 32.65,
+        "predicted_min_temperature": 22.64
+    },
+    {
+        "grid_id": "GRID_01",
+        "base_date": "2026-06-25",
+        "horizon_days": 30,
+        "target_date": "2026-07-25",
+        "predicted_rainfall": 14.48,
+        "predicted_max_temperature": 34.52,
+        "predicted_min_temperature": 24.17
+    }
+]

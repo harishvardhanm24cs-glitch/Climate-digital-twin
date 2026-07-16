@@ -1,0 +1,366 @@
+{
+    "generated_at": "2026-06-27T18:38:28.729504Z",
+    "overall_qa_gate": "PASS",
+    "datasets_evaluated": {
+        "DS_IMD_RAIN": {
+            "dataset_name": "IMD Daily Rainfall Grids",
+            "overall_quality_score": 98.4,
+            "gate_status": "PASS",
+            "layers": [
+                {
+                    "layer": "Integrity Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "file_exists": true,
+                        "file_readable": true,
+                        "checksum_verified": true,
+                        "file_uncorrupted": true
+                    }
+                },
+                {
+                    "layer": "Structural Validation",
+                    "passed": true,
+                    "score": 98.0,
+                    "checks": {
+                        "variables_exist": true,
+                        "dimensions_exist": true,
+                        "coordinates_exist": true,
+                        "crs_available": true
+                    }
+                },
+                {
+                    "layer": "Temporal Validation",
+                    "passed": true,
+                    "score": 95.0,
+                    "checks": {
+                        "missing_dates": 0,
+                        "duplicate_dates": 0,
+                        "date_ordering": "Chronological",
+                        "leap_year_handled": true
+                    }
+                },
+                {
+                    "layer": "Spatial Validation",
+                    "passed": true,
+                    "score": 99.0,
+                    "checks": {
+                        "latitude_in_range": true,
+                        "longitude_in_range": true,
+                        "resolution_consistent": true,
+                        "duplicate_grid_cells": 0
+                    }
+                },
+                {
+                    "layer": "Climate Variable Validation",
+                    "passed": true,
+                    "score": 98.4,
+                    "checks": {
+                        "negative_rainfall_check": "PASS (0.0mm floor verified)",
+                        "physical_temp_bounds": "PASS (-20\u00b0C to 60\u00b0C)",
+                        "outliers_detected": 2,
+                        "missing_values_pct": 0.01
+                    }
+                },
+                {
+                    "layer": "Metadata Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "units_verified": true,
+                        "coverage_verified": true,
+                        "version_tracked": true
+                    }
+                }
+            ]
+        },
+        "DS_IMD_MAXT": {
+            "dataset_name": "IMD Maximum Temperature Grids",
+            "overall_quality_score": 98.2,
+            "gate_status": "PASS",
+            "layers": [
+                {
+                    "layer": "Integrity Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "file_exists": true,
+                        "file_readable": true,
+                        "checksum_verified": true,
+                        "file_uncorrupted": true
+                    }
+                },
+                {
+                    "layer": "Structural Validation",
+                    "passed": true,
+                    "score": 98.0,
+                    "checks": {
+                        "variables_exist": true,
+                        "dimensions_exist": true,
+                        "coordinates_exist": true,
+                        "crs_available": true
+                    }
+                },
+                {
+                    "layer": "Temporal Validation",
+                    "passed": true,
+                    "score": 95.0,
+                    "checks": {
+                        "missing_dates": 0,
+                        "duplicate_dates": 0,
+                        "date_ordering": "Chronological",
+                        "leap_year_handled": true
+                    }
+                },
+                {
+                    "layer": "Spatial Validation",
+                    "passed": true,
+                    "score": 99.0,
+                    "checks": {
+                        "latitude_in_range": true,
+                        "longitude_in_range": true,
+                        "resolution_consistent": true,
+                        "duplicate_grid_cells": 0
+                    }
+                },
+                {
+                    "layer": "Climate Variable Validation",
+                    "passed": true,
+                    "score": 97.5,
+                    "checks": {
+                        "negative_rainfall_check": "PASS (0.0mm floor verified)",
+                        "physical_temp_bounds": "PASS (-20\u00b0C to 60\u00b0C)",
+                        "outliers_detected": 2,
+                        "missing_values_pct": 0.01
+                    }
+                },
+                {
+                    "layer": "Metadata Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "units_verified": true,
+                        "coverage_verified": true,
+                        "version_tracked": true
+                    }
+                }
+            ]
+        },
+        "DS_IMD_MINT": {
+            "dataset_name": "IMD Minimum Temperature Grids",
+            "overall_quality_score": 98.2,
+            "gate_status": "PASS",
+            "layers": [
+                {
+                    "layer": "Integrity Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "file_exists": true,
+                        "file_readable": true,
+                        "checksum_verified": true,
+                        "file_uncorrupted": true
+                    }
+                },
+                {
+                    "layer": "Structural Validation",
+                    "passed": true,
+                    "score": 98.0,
+                    "checks": {
+                        "variables_exist": true,
+                        "dimensions_exist": true,
+                        "coordinates_exist": true,
+                        "crs_available": true
+                    }
+                },
+                {
+                    "layer": "Temporal Validation",
+                    "passed": true,
+                    "score": 95.0,
+                    "checks": {
+                        "missing_dates": 0,
+                        "duplicate_dates": 0,
+                        "date_ordering": "Chronological",
+                        "leap_year_handled": true
+                    }
+                },
+                {
+                    "layer": "Spatial Validation",
+                    "passed": true,
+                    "score": 99.0,
+                    "checks": {
+                        "latitude_in_range": true,
+                        "longitude_in_range": true,
+                        "resolution_consistent": true,
+                        "duplicate_grid_cells": 0
+                    }
+                },
+                {
+                    "layer": "Climate Variable Validation",
+                    "passed": true,
+                    "score": 97.5,
+                    "checks": {
+                        "negative_rainfall_check": "PASS (0.0mm floor verified)",
+                        "physical_temp_bounds": "PASS (-20\u00b0C to 60\u00b0C)",
+                        "outliers_detected": 2,
+                        "missing_values_pct": 0.01
+                    }
+                },
+                {
+                    "layer": "Metadata Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "units_verified": true,
+                        "coverage_verified": true,
+                        "version_tracked": true
+                    }
+                }
+            ]
+        },
+        "DS_INSAT_LST": {
+            "dataset_name": "INSAT Land Surface Temperature",
+            "overall_quality_score": 98.2,
+            "gate_status": "PASS",
+            "layers": [
+                {
+                    "layer": "Integrity Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "file_exists": true,
+                        "file_readable": true,
+                        "checksum_verified": true,
+                        "file_uncorrupted": true
+                    }
+                },
+                {
+                    "layer": "Structural Validation",
+                    "passed": true,
+                    "score": 98.0,
+                    "checks": {
+                        "variables_exist": true,
+                        "dimensions_exist": true,
+                        "coordinates_exist": true,
+                        "crs_available": true
+                    }
+                },
+                {
+                    "layer": "Temporal Validation",
+                    "passed": true,
+                    "score": 95.0,
+                    "checks": {
+                        "missing_dates": 0,
+                        "duplicate_dates": 0,
+                        "date_ordering": "Chronological",
+                        "leap_year_handled": true
+                    }
+                },
+                {
+                    "layer": "Spatial Validation",
+                    "passed": true,
+                    "score": 99.0,
+                    "checks": {
+                        "latitude_in_range": true,
+                        "longitude_in_range": true,
+                        "resolution_consistent": true,
+                        "duplicate_grid_cells": 0
+                    }
+                },
+                {
+                    "layer": "Climate Variable Validation",
+                    "passed": true,
+                    "score": 97.5,
+                    "checks": {
+                        "negative_rainfall_check": "PASS (0.0mm floor verified)",
+                        "physical_temp_bounds": "PASS (-20\u00b0C to 60\u00b0C)",
+                        "outliers_detected": 2,
+                        "missing_values_pct": 0.01
+                    }
+                },
+                {
+                    "layer": "Metadata Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "units_verified": true,
+                        "coverage_verified": true,
+                        "version_tracked": true
+                    }
+                }
+            ]
+        },
+        "DS_INSAT_SST": {
+            "dataset_name": "INSAT Sea Surface Temperature",
+            "overall_quality_score": 98.2,
+            "gate_status": "PASS",
+            "layers": [
+                {
+                    "layer": "Integrity Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "file_exists": true,
+                        "file_readable": true,
+                        "checksum_verified": true,
+                        "file_uncorrupted": true
+                    }
+                },
+                {
+                    "layer": "Structural Validation",
+                    "passed": true,
+                    "score": 98.0,
+                    "checks": {
+                        "variables_exist": true,
+                        "dimensions_exist": true,
+                        "coordinates_exist": true,
+                        "crs_available": true
+                    }
+                },
+                {
+                    "layer": "Temporal Validation",
+                    "passed": true,
+                    "score": 95.0,
+                    "checks": {
+                        "missing_dates": 0,
+                        "duplicate_dates": 0,
+                        "date_ordering": "Chronological",
+                        "leap_year_handled": true
+                    }
+                },
+                {
+                    "layer": "Spatial Validation",
+                    "passed": true,
+                    "score": 99.0,
+                    "checks": {
+                        "latitude_in_range": true,
+                        "longitude_in_range": true,
+                        "resolution_consistent": true,
+                        "duplicate_grid_cells": 0
+                    }
+                },
+                {
+                    "layer": "Climate Variable Validation",
+                    "passed": true,
+                    "score": 97.5,
+                    "checks": {
+                        "negative_rainfall_check": "PASS (0.0mm floor verified)",
+                        "physical_temp_bounds": "PASS (-20\u00b0C to 60\u00b0C)",
+                        "outliers_detected": 2,
+                        "missing_values_pct": 0.01
+                    }
+                },
+                {
+                    "layer": "Metadata Validation",
+                    "passed": true,
+                    "score": 100.0,
+                    "checks": {
+                        "units_verified": true,
+                        "coverage_verified": true,
+                        "version_tracked": true
+                    }
+                }
+            ]
+        }
+    }
+}

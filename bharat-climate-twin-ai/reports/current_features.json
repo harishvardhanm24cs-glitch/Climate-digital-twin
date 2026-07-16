@@ -1,0 +1,22 @@
+{
+    "temporal": {
+        "source": "feature_repository",
+        "status": "unavailable"
+    },
+    "spatial": {
+        "source": "feature_repository",
+        "status": "unavailable"
+    },
+    "climate": {
+        "source": "feature_repository",
+        "status": "unavailable"
+    },
+    "quality": {
+        "source": "feature_repository",
+        "status": "unavailable"
+    },
+    "summary": {
+        "source": "feature_repository",
+        "status": "unavailable"
+    }
+}

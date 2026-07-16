@@ -1,0 +1,5 @@
+{
+    "rain": "rainfall_mm",
+    "max_temp": "max_temperature_c",
+    "min_temp": "min_temperature_c"
+}

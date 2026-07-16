@@ -1,0 +1,22 @@
+{
+    "rainfall": {
+        "source": "anomaly_repository",
+        "status": "unavailable"
+    },
+    "temperature": {
+        "source": "anomaly_repository",
+        "status": "unavailable"
+    },
+    "district": {
+        "source": "anomaly_repository",
+        "status": "unavailable"
+    },
+    "summary": {
+        "source": "anomaly_repository",
+        "status": "unavailable"
+    },
+    "statistics": {
+        "source": "anomaly_repository",
+        "status": "unavailable"
+    }
+}

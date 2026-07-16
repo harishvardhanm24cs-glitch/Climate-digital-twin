@@ -1,0 +1,26 @@
+{
+    "total_cells": 437,
+    "coverage_area_deg2": 24.75,
+    "lat_span_deg": 5.5,
+    "lon_span_deg": 4.5,
+    "resolution_deg": 0.25,
+    "crs": "EPSG:4326 WGS84",
+    "bounding_box": {
+        "min_lat": 8.0,
+        "max_lat": 13.5,
+        "min_lon": 76.0,
+        "max_lon": 80.5,
+        "leaflet_bounds": [
+            [
+                8.0,
+                76.0
+            ],
+            [
+                13.5,
+                80.5
+            ]
+        ]
+    },
+    "generated_at": "2026-06-27T19:03:37.333497Z",
+    "geojson_path": "spatial_grid.geojson"
+}
